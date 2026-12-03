@@ -1,0 +1,15 @@
+{
+  "name": "@tallysnap/gas",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "build": "node scripts/build-gas.mjs"
+  },
+  "devDependencies": {
+    "@types/google-apps-script": "^1.0.95",
+    "esbuild": "^0.25.0",
+    "typescript": "^5.7.2"
+  }
+}
